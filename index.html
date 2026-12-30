@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京の雛 — 京都女兒節與雛人形傳統文化</title>
+  <!-- 網站分頁小圖示 (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="assets/images/app.jpg">
+  <link rel="apple-touch-icon" href="assets/images/app.jpg">
+  <!-- Google Fonts: 引入具日式典雅風格的襯線與無襯線字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- 樣式表 -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 頁面載入動畫 (加分項: 自製 SVG 動畫) -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <svg class="sakura-spinner" viewBox="0 0 100 100" width="60" height="60">
+      <circle cx="50" cy="50" r="40" fill="none" stroke="var(--color-peach)" stroke-width="2" stroke-dasharray="60 190" />
+      <path d="M50 20 C58 32, 65 40, 50 50 C35 40, 42 32, 50 20 Z" fill="var(--color-primary)" />
+      <path d="M50 80 C58 68, 65 60, 50 50 C35 60, 42 68, 50 80 Z" fill="var(--color-primary)" />
+      <path d="M20 50 C32 58, 40 65, 50 50 C40 35, 32 42, 20 50 Z" fill="var(--color-primary)" />
+      <path d="M80 50 C68 58, 60 65, 50 50 C60 35, 68 42, 80 50 Z" fill="var(--color-primary)" />
+    </svg>
+    <p>京の雛 · 載入春之祈願</p>
+  </div>
+
+  <!-- 頂部導覽列 (Header & Nav) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" title="返回首頁">
+        <span class="logo-mark">雛</span>
+        <span class="logo-text">京の雛<small>京都女兒節</small></span>
+      </a>
+
+      <!-- 漢堡選單按鈕 (手機版) -->
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="開啟導覽選單" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- 導覽連結 -->
+      <nav class="main-nav" id="main-nav" aria-label="主導覽">
+        <ul>
+          <li><a href="#origin">節日起源</a></li>
+          <li><a href="#dolls">雛人形圖鑑</a></li>
+          <li><a href="#spots">京都名所</a></li>
+          <li><a href="#planner">行程預約</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 主視覺區 (Hero Section + bg-sakura.mp4 背景影片) -->
+    <section id="hero" class="hero-section">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=80">
+        <source src="assets/videos/bg-sakura.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="hero-subtitle fade-in-up">上巳の節句 · 桃之節句</p>
+        <h1 class="hero-title fade-in-up delay-1">京都女兒節與<br>雛人形的千年風雅</h1>
+        <p class="hero-desc fade-in-up delay-2">
+          每年三月三日，京都町家與古寺陳列起華麗的「京雛」。在桃花與菱餅的祝福中，體驗守護孩童平安長大的傳統美學。
+        </p>
+        <div class="hero-actions fade-in-up delay-3">
+          <a href="#dolls" class="btn btn-primary btn-shine">探索雛人形</a>
+          <a href="#planner" class="btn btn-glass">規劃春季賞雛之旅</a>
+        </div>
+      </div>
+
+      <!-- 向下滾動提示 -->
+      <a href="#origin" class="scroll-indicator" aria-label="向下滾動">
+        <span>SCROLL</span>
+        <div class="line"></div>
+      </a>
+    </section>
+
+    <!-- 節日起源與京雛特色 (Flexbox + Grid 雜誌排版) -->
+    <section id="origin" class="section origin-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">HISTORY & TRADITION</span>
+          <h2 class="section-title">京雛與關東雛的優雅差異</h2>
+          <p class="section-desc">源自平安時代的「流雛」習俗，京都保留了最古雅的宮廷禮制與擺設傳統。</p>
+        </header>
+
+        <div class="origin-grid">
+          <article class="origin-feature reveal">
+            <div class="image-zoom-box">
+              <img src="assets/images/fasteval.jpg" alt="京都傳統町家建築與春日氛圍" title="京都傳統町家與春日">
+            </div>
+            <div class="origin-feature-body">
+              <h3>源自平安貴族的祈福儀式</h3>
+              <p>女兒節（雛祭り）起源於平安時代的「上巳節」。當時人們會用紙製人偶（形代）觸摸身體以轉移厄運，再放入鴨川流走，稱為「流雛（流し雛）」。如今，下鴨神社仍每年舉行這項莊嚴的傳統儀式。</p>
+            </div>
+          </article>
+
+          <div class="origin-cards">
+            <article class="info-card reveal">
+              <span class="card-num">01</span>
+              <h3>男右女左的古禮</h3>
+              <p>與現代常見的「關東雛」相反，京都傳統的「京雛」遵循古代「左上位（從人偶視角）」禮制，因此從觀賞者角度看，男雛（御內裏樣）位於右側，女雛（御雛樣）位於左側。</p>
+            </article>
+
+            <article class="info-card reveal">
+              <span class="card-num">02</span>
+              <h3>典雅的京染工藝</h3>
+              <p>京雛的衣飾講究西陣織金襴與精緻手工刺繡，臉部表情較為含蓄內斂（俗稱「京臉」），展現京都千年職人傳承的纖細美感。</p>
+            </article>
+
+            <article class="info-card reveal">
+              <span class="card-num">03</span>
+              <h3>節慶點心：菱餅與引千切</h3>
+              <p>除了代表雪地、新綠與桃花的紅白綠三色「菱餅」與白酒，京都特有的女兒節和菓子是「引千切（ひちぎり）」，象徵對女孩的長壽祈願。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 雛人形圖鑑 (JS 動態渲染 + 分類篩選 + 點擊彈窗) -->
+    <section id="dolls" class="section dolls-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">HINANINGYO GALLERY</span>
+          <h2 class="section-title">雛人形階梯與文化圖鑑</h2>
+          <p class="section-desc">透過 JS 動態渲染呈現各階層人偶與京都特色節慶物品，點擊任一圖卡可檢視詳細典故。</p>
+        </header>
+
+        <!-- 分類篩選按鈕 -->
+        <div class="filter-bar reveal" role="tablist" aria-label="篩選雛人形類別">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部展示</button>
+          <button class="filter-btn" data-filter="doll" role="tab" aria-selected="false">雛人形階層</button>
+          <button class="filter-btn" data-filter="item" role="tab" aria-selected="false">道具與御膳</button>
+          <button class="filter-btn" data-filter="sweet" role="tab" aria-selected="false">京都節慶點心</button>
+        </div>
+
+        <!-- 動態生成卡片容器 -->
+        <div class="dolls-grid" id="dolls-container" aria-live="polite">
+          <!-- JavaScript (main.js) 將從 data.js 讀取並渲染至此 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 京都賞雛名所 (CSS Grid 不對稱瀑布/雜誌排版) -->
+    <section id="spots" class="section spots-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">KYOTO SPOTS</span>
+          <h2 class="section-title">京都春季賞雛名所</h2>
+          <p class="section-desc">在古老的神社與町家之間，感受最具代表性的三月女兒節氛圍。</p>
+        </header>
+
+        <div class="spots-bento-grid" id="spots-container">
+          <!-- JavaScript (main.js) 將動態渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 互動表單：行程規劃 / 預約導覽 -->
+    <section id="planner" class="section planner-section">
+      <div class="container">
+        <div class="planner-wrapper glass-panel reveal">
+          <div class="planner-info">
+            <span class="section-tag">TRIP PLANNER</span>
+            <h2>預約京都賞雛文化體驗</h2>
+            <p>填寫您的旅遊偏好，我們將為您規劃包含下鴨神社流雛儀式、町家雛展與和菓子手作的專屬一日行程。</p>
+            <ul class="planner-highlights">
+              <li>免費取得京都女兒節散策地圖 PDF</li>
+              <li>中文文化導覽員預約諮詢</li>
+              <li>傳統町家「引千切」和菓子體驗推薦</li>
+            </ul>
+          </div>
+
+          <form id="trip-form" class="trip-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userName">聯絡人姓名 <span class="required">*</span></label>
+                <input type="text" id="userName" name="userName" placeholder="例如：林小櫻" required>
+              </div>
+              <div class="form-group">
+                <label for="userEmail">電子郵件 <span class="required">*</span></label>
+                <input type="email" id="userEmail" name="userEmail" placeholder="example@mail.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="visitDate">預計參訪日期 <span class="required">*</span></label>
+                <input type="date" id="visitDate" name="visitDate" required>
+              </div>
+              <div class="form-group">
+                <label for="tourType">行程主題偏好</label>
+                <select id="tourType" name="tourType">
+                  <option value="classic">經典古寺與流雛祭典（下鴨神社）</option>
+                  <option value="machiya">京都町家雛展與職人巡禮</option>
+                  <option value="sweets">和菓子手作與茶屋巡禮</option>
+                  <option value="custom">全客製化深度文化之旅</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">想體驗的活動項目（可複選）</span>
+              <div class="checkbox-group">
+                <label class="checkbox-item">
+                  <input type="checkbox" name="activities" value="流雛儀式觀賞" checked>
+                  <span>流雛儀式觀賞</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="activities" value="和服體驗">
+                  <span>和服體驗</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="activities" value="引千切和菓子製作">
+                  <span>引千切和菓子製作</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="activities" value="京雛工房參觀">
+                  <span>京雛工房參觀</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="userNote">其他需求或備註</label>
+              <textarea id="userNote" name="userNote" rows="3" placeholder="例如：同行有長輩或孩童、希望安排素食午餐等..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-shine btn-block">送出行程規劃申請</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="logo-text">京の雛 · 京都女兒節傳統文化</p>
+        <p class="footer-note">本網頁為「基礎網頁設計專題作業」展示作品，僅供學術與文化介紹使用。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#origin">節日起源</a>
+        <a href="#dolls">雛人形圖鑑</a>
+        <a href="#spots">京都名所</a>
+        <a href="#planner">行程預約</a>
+      </div>
+      <p class="copyright">© IC1A 製作專題</p>
+    </div>
+  </footer>
+
+  <!-- 互動式詳情彈窗 (Modal / Lightbox) -->
+  <div id="detail-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="關閉視窗">×</button>
+      <div class="modal-body" id="modal-body">
+        <!-- 由 JS 動態填入內容 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 客服機器人浮動按鈕 -->
+  <button id="chat-toggle" class="chat-toggle" aria-label="開啟文化小幫手客服" title="問問京の雛小幫手">
+    <span>💬</span>
+  </button>
+
+  <!-- 客服對話視窗 -->
+  <aside id="chat-widget" class="chat-widget" aria-label="京都女兒節客服小幫手" hidden>
+    <header class="chat-header">
+      <div class="chat-title">
+        <span class="chat-avatar">雛</span>
+        <div>
+          <h3>京の雛 · 文化小幫手</h3>
+          <small>自動解答女兒節與景點問題</small>
+        </div>
+      </div>
+      <button id="chat-close" class="chat-close" aria-label="關閉客服視窗">×</button>
+    </header>
+
+    <div id="chat-messages" class="chat-messages" role="log" aria-live="polite">
+      <div class="chat-msg bot">
+        您好！我是「京の雛」文化小幫手。您可以問我關於<strong>京雛擺設、流雛祭、菱餅、引千切、賞雛景點</strong>或<strong>預約行程</strong>等問題喔！
+      </div>
+    </div>
+
+    <!-- 快捷提問按鈕 -->
+    <div class="chat-quick-replies">
+      <button type="button" class="quick-btn" data-q="京雛跟關東雛差在哪？">京雛差異</button>
+      <button type="button" class="quick-btn" data-q="下鴨神社流雛祭什麼時候？">流雛祭日期</button>
+      <button type="button" class="quick-btn" data-q="京都女兒節有什麼點心？">節慶點心</button>
+      <button type="button" class="quick-btn" data-q="怎麼預約導覽行程？">如何預約</button>
+    </div>
+
+    <form id="chat-form" class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="請輸入關鍵字，例如：菱餅、男右女左..." autocomplete="off" required>
+      <button type="submit" aria-label="送出訊息">送出</button>
+    </form>
+  </aside>
+
+  <!-- 回到頂部浮動按鈕 -->
+  <button id="back-to-top" class="back-to-top" aria-label="回到頁面頂部" title="回到頂部">
+    ⇧
+  </button>
+
+  <!-- JavaScript 檔案分離 -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
